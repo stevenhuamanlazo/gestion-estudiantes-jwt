@@ -3,7 +3,7 @@
 .contenido { min-width: 0; }
 .cabecera { padding: 32px 40px 0; }
 .cabecera h1 { font-family: var(--serif); font-weight: 500; font-size: 2.1rem; color: var(--bosque); }
-.cabecera p { color: var(--suave); text-transform: capitalize; margin-top: 4px; font-size: 0.9rem; }
+.cabecera p { color: var(--suave); margin-top: 4px; font-size: 0.9rem; }
 main { padding: 24px 40px 56px; max-width: 1220px; }
 
 /* ---------- Panel lateral ---------- */

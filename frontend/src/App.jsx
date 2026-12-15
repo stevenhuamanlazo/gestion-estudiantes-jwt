@@ -43,7 +43,7 @@ export default function App() {
       <div className="contenido">
         <header className="cabecera">
           <h1>Estudiantes</h1>
-          <p>{fecha}</p>
+          <p>{fecha.charAt(0).toUpperCase() + fecha.slice(1)}</p>
         </header>
         <main>
           <Students onUnauthorized={salir} />
