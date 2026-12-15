@@ -30,6 +30,7 @@ export default function App() {
         <nav>
           <span className="nav-item">Estudiantes</span>
         </nav>
+        <p className="firma">Evaluación Final · Semestre IX<br />Huamanlazo Pariona, Steven</p>
         <div className="side-pie">
           <div className="usuario">
             <span className="avatar">{user[0].toUpperCase()}</span>

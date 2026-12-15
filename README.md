@@ -28,4 +28,5 @@ Endpoints:
 Abrir http://localhost:5173
 
 ## Autor
-Steven Huamanlazo
+Apellidos y Nombres: Huamanlazo Pariona, Steven  
+Fecha: 15 de diciembre de 2026

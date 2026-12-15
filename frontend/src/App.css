@@ -151,3 +151,7 @@ td.vacio { text-align: center; color: var(--suave); padding: 32px; }
 @media (max-width: 520px) {
   .panel { padding: 16px; }
 }
+.firma {
+  margin-top: 28px; padding-top: 14px; font-size: 0.74rem; line-height: 1.6;
+  color: rgba(233, 228, 214, 0.65); border-top: 1px solid rgba(255, 255, 255, 0.12);
+}

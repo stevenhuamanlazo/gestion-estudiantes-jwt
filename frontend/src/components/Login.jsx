@@ -33,6 +33,7 @@ export default function Login({ onLogin }) {
         <h1>Registro<br />Académico</h1>
         <p>Gestión de estudiantes de la Facultad de Ingeniería de Sistemas.</p>
         <small>Desarrollo de Aplicaciones Web · Semestre IX</small>
+        <small>Autor: Huamanlazo Pariona, Steven</small>
       </section>
 
       <section className="login-form">
