@@ -1,15 +1,23 @@
 :root {
-  --azul: #2563eb;
-  --azul-oscuro: #1e3a8a;
-  --gris: #6b7280;
-  --borde: #e5e7eb;
+  --bosque: #0f2e26;
+  --bosque-2: #17433a;
+  --papel: #f4f1ea;
+  --tarjeta: #fffdf8;
+  --tinta: #1c1b18;
+  --suave: #6b665a;
+  --regla: #ddd6c6;
+  --ocre: #b9812a;
+  --ocre-osc: #96661b;
+  --ladrillo: #a63d2f;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
-  background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 60%);
-  color: #111827;
-  min-height: 100vh;
+  font-family: var(--sans);
+  background: var(--papel);
+  color: var(--tinta);
+  -webkit-font-smoothing: antialiased;
 }
-h1, h2 { margin: 0; }
+h1, h2, p { margin: 0; }
