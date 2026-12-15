@@ -1,14 +1,9 @@
--- Sistema de Gestión de Estudiantes (JWT)
+-- Script 2 de 3: creación de las tablas
 -- Evaluación Final - Desarrollo de Aplicaciones Web - UNCP
 -- Autor: Huamanlazo Pariona, Steven
 --
 -- Nota: la aplicación también crea estas tablas automáticamente al iniciar
--- (spring.jpa.hibernate.ddl-auto=update). Este script sirve para crear la
--- base manualmente o como documentación del modelo de datos.
-
-CREATE DATABASE IF NOT EXISTS estudiantes_db
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_unicode_ci;
+-- (spring.jpa.hibernate.ddl-auto=update).
 
 USE estudiantes_db;
 
@@ -34,8 +29,3 @@ CREATE TABLE IF NOT EXISTS estudiantes (
   UNIQUE KEY uk_estudiantes_codigo (codigo),
   UNIQUE KEY uk_estudiantes_dni (dni)
 ) ENGINE=InnoDB;
-
--- Datos de ejemplo (opcional)
-INSERT IGNORE INTO estudiantes (codigo, dni, nombres, apellidos, correo, carrera) VALUES
-  ('2020001', '12345678', 'Ana',  'Quispe', 'ana@uncp.edu.pe',  'Ingenieria de Sistemas'),
-  ('2020002', '87654321', 'Luis', 'Rojas',  'luis@uncp.edu.pe', 'Ingenieria de Sistemas');
