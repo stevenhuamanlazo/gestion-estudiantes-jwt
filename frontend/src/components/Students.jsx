@@ -28,7 +28,7 @@ export default function Students({ onUnauthorized }) {
 
   const manejarError = (err, texto) => {
     if (err.response?.status === 401) onUnauthorized();
-    else setError(texto);
+    else setError(err.response?.data?.message || texto);
   };
 
   const cargar = async () => {
