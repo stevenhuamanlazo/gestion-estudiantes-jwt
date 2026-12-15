@@ -11,6 +11,8 @@ Aplicación web con autenticación JWT y CRUD de estudiantes.
 ## Backend
 Requiere MySQL en `localhost:3306` (la base `estudiantes_db` se crea sola).
 
+El script SQL con la base y las tablas (`usuarios` y `estudiantes`) está en `backend/database/schema.sql` (opcional: Hibernate también las crea al iniciar).
+
     cd backend
     $env:DB_PASSWORD="tu_contraseña_mysql"
     .\mvnw.cmd spring-boot:run
