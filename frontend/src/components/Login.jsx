@@ -27,21 +27,34 @@ export default function Login({ onLogin }) {
   };
 
   return (
-    <div className="card login">
-      <h2>{modo === "login" ? "Iniciar sesión" : "Crear cuenta"}</h2>
-      <form onSubmit={enviar}>
-        <label>Usuario
-          <input value={username} onChange={(e) => setUsername(e.target.value)} required />
-        </label>
-        <label>Contraseña
-          <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} required minLength={4} />
-        </label>
-        <button className="btn" type="submit">{modo === "login" ? "Ingresar" : "Registrarme"}</button>
-      </form>
-      {msg && <p className="msg">{msg}</p>}
-      <button className="link" onClick={() => { setMsg(""); setModo(modo === "login" ? "register" : "login"); }}>
-        {modo === "login" ? "¿No tienes cuenta? Regístrate" : "¿Ya tienes cuenta? Inicia sesión"}
-      </button>
+    <div className="login-page">
+      <section className="login-brand">
+        <span className="sello">FIS · UNCP</span>
+        <h1>Registro<br />Académico</h1>
+        <p>Gestión de estudiantes de la Facultad de Ingeniería de Sistemas.</p>
+        <small>Desarrollo de Aplicaciones Web · Semestre IX</small>
+      </section>
+
+      <section className="login-form">
+        <form onSubmit={enviar}>
+          <h2>{modo === "login" ? "Acceso al sistema" : "Crear cuenta"}</h2>
+          <p className="sub">
+            {modo === "login" ? "Ingresa con tus credenciales." : "Regístrate para administrar estudiantes."}
+          </p>
+          <label>Usuario
+            <input value={username} onChange={(e) => setUsername(e.target.value)} required />
+          </label>
+          <label>Contraseña
+            <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} required minLength={4} />
+          </label>
+          <button className="btn" type="submit">{modo === "login" ? "Ingresar" : "Registrarme"}</button>
+          {msg && <p className="aviso">{msg}</p>}
+          <button type="button" className="link"
+                  onClick={() => { setMsg(""); setModo(modo === "login" ? "register" : "login"); }}>
+            {modo === "login" ? "¿No tienes cuenta? Regístrate" : "¿Ya tienes cuenta? Inicia sesión"}
+          </button>
+        </form>
+      </section>
     </div>
   );
 }

@@ -14,18 +14,40 @@ export default function App() {
     setUser(null);
   };
 
+  if (!user) return <Login onLogin={setUser} />;
+
+  const fecha = new Date().toLocaleDateString("es-PE", {
+    weekday: "long", day: "numeric", month: "long", year: "numeric",
+  });
+
   return (
-    <div className="app">
-      <header className="topbar">
-        <h1>Gestión de Estudiantes</h1>
-        {user && (
-          <div className="sesion">
-            <span>Usuario: {user}</span>
-            <button className="btn secundario" onClick={salir}>Salir</button>
+    <div className="shell">
+      <aside className="side">
+        <div className="marca">
+          <span className="sello">FIS · UNCP</span>
+          <strong>Registro Académico</strong>
+        </div>
+        <nav>
+          <span className="nav-item">Estudiantes</span>
+        </nav>
+        <div className="side-pie">
+          <div className="usuario">
+            <span className="avatar">{user[0].toUpperCase()}</span>
+            <span>{user}</span>
           </div>
-        )}
-      </header>
-      <main>{user ? <Students onUnauthorized={salir} /> : <Login onLogin={setUser} />}</main>
+          <button className="btn-salir" onClick={salir}>Cerrar sesión</button>
+        </div>
+      </aside>
+
+      <div className="contenido">
+        <header className="cabecera">
+          <h1>Estudiantes</h1>
+          <p>{fecha}</p>
+        </header>
+        <main>
+          <Students onUnauthorized={salir} />
+        </main>
+      </div>
     </div>
   );
 }
